@@ -25,7 +25,6 @@ zcash_address = "0.14"
 zcash_note_encryption = { version = "0.5.1", default-features = false }
 zcash_protocol = "0.11"
 zip32 = "0.3"
-subtle = "2.6.1"
 
 [build-dependencies]
 tonic-build = "0.10"
